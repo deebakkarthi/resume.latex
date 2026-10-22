@@ -35,6 +35,7 @@
 \RequirePackage{enumitem}
 % fancy bullet points
 \RequirePackage{pifont}
+\RequirePackage{underscore}
 
 \hypersetup{%
   urlcolor=uvaOrange,
