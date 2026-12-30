@@ -6,7 +6,7 @@
 
 \RequirePackage[
   letterpaper,
-  margin = 0.5in
+  margin = 0.5in,
 ]{geometry}
 \setlength{\parindent}{0pt}
 
@@ -235,7 +235,7 @@
 
 \newcommand\projectEntry[3][]{
   \pgfkeys{/projectEntry, #1}%
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \small
       \raggedright
@@ -247,7 +247,7 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     {
       \large
       \textsc{
@@ -268,6 +268,7 @@
     }
   \end{minipage}
   \vspace{5pt}
+  \hfill \break
 }
 
 \pgfkeys{%
