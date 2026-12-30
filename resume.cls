@@ -121,7 +121,7 @@
 
 \newcommand\educationEntry[2][]{
   \pgfkeys{/educationEntry, #1}%
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \small
       \raggedright
@@ -137,7 +137,7 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     {
       \large
       \ifthenelse{\equal{\educationEntryInstitution}{University of Virginia}}
@@ -171,7 +171,8 @@
       }%
     }
   \end{minipage}
-  \vspace{3pt}
+  \par
+  \vspace{2pt}
 }
 
 \pgfkeys{
@@ -185,7 +186,7 @@
 
 \newcommand\experienceEntry[2][]{
   \pgfkeys{/experienceEntry, #1}%
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \small
       \raggedright
@@ -197,7 +198,7 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     {
       \large
       \ifthenelse{\equal{\experienceEntryWorkplace}{University of Virginia}}
@@ -223,7 +224,8 @@
       #2
     }
   \end{minipage}
-  \vspace{5pt}
+  \par
+  \vspace{2pt}
 }
 
 \pgfkeys{
@@ -267,8 +269,8 @@
       #3
     }
   \end{minipage}
-  \vspace{5pt}
-  \hfill \break
+  \par
+  \vspace{3pt}
 }
 
 \pgfkeys{%
@@ -287,7 +289,7 @@
 
 \newcommand\publicationEntry[1][]{
   \pgfkeys{/publicationEntry, default, #1}%
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \ifthenelse{\equal{\publicationEntryDate}{Forthcoming}}{
         \footnotesize
@@ -305,7 +307,7 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     \publicationEntryTitle{}
     \ifthenelse{\equal{\publicationEntryVenue}{}}{}{in
     \textit{\publicationEntryVenue}}.
@@ -315,11 +317,11 @@
     \par
   \end{minipage}
   \par
-  \vspace{3pt}
+  \vspace{2pt}
 }
 
 \newcommand\skillsEntry[2]{
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \small
       \begin{flushleft}
@@ -330,7 +332,7 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     #2
   \end{minipage}
   \par
@@ -352,7 +354,7 @@
 
 \newcommand\serviceEntry[1][]{
   \pgfkeys{/serviceEntry, default, #1}%
-  \begin{minipage}[t]{0.08\textwidth}
+  \begin{minipage}[t]{0.08\linewidth}
     {
       \small
       \raggedright
@@ -362,10 +364,10 @@
   \hfill
   \vline
   \hfill
-  \begin{minipage}[t]{0.89\textwidth}
+  \begin{minipage}[t]{0.89\linewidth}
     \serviceEntryTitle{}. \href{\serviceEntryWebsite}{\serviceEntryVenue{}}
     \par
   \end{minipage}
   \par
-  \vspace{3pt}
+  \vspace{2pt}
 }
